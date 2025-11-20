@@ -1,0 +1,161 @@
+* Extended Quick Start                   :verb:
+# Comments start with '#'. You can only place
+# comments before the URL and in the headers.
+
+template http://0.0.0.0:3000
+Accept: application/json
+
+** Get all blocks
+
+get /blocks
+Content-Type: application/json; charset=utf-8
+
+
+** Get all txs
+
+get /txs
+Content-Type: application/json; charset=utf-8
+
+
+** Add transaction to the pool
+
+post /txs
+Content-Type: application/json; charset=utf-8
+
+{
+  "amount": 100,
+  "recipient": [
+    213,
+    25,
+    152,
+    85,
+    30,
+    45,
+    103,
+    13,
+    141,
+    220,
+    25,
+    231,
+    93,
+    151,
+    252,
+    113,
+    151,
+    125,
+    139,
+    81,
+    192,
+    88,
+    9,
+    238,
+    149,
+    242,
+    224,
+    156,
+    66,
+    33,
+    104,
+    108
+  ],
+  "sender": [
+    92,
+    117,
+    169,
+    108,
+    50,
+    159,
+    221,
+    228,
+    45,
+    171,
+    150,
+    187,
+    138,
+    172,
+    32,
+    187,
+    60,
+    78,
+    92,
+    5,
+    252,
+    213,
+    237,
+    18,
+    162,
+    31,
+    80,
+    106,
+    204,
+    108,
+    91,
+    214
+  ],
+  "signature": [
+    85,
+    39,
+    104,
+    195,
+    74,
+    31,
+    213,
+    14,
+    65,
+    77,
+    155,
+    32,
+    7,
+    101,
+    11,
+    183,
+    28,
+    186,
+    47,
+    86,
+    248,
+    117,
+    35,
+    253,
+    255,
+    252,
+    213,
+    221,
+    44,
+    150,
+    123,
+    195,
+    82,
+    139,
+    76,
+    240,
+    219,
+    56,
+    51,
+    65,
+    73,
+    224,
+    6,
+    68,
+    105,
+    23,
+    20,
+    58,
+    67,
+    100,
+    113,
+    56,
+    141,
+    81,
+    193,
+    70,
+    116,
+    152,
+    66,
+    47,
+    75,
+    39,
+    252,
+    7
+  ]
+}
